@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T03:06:30.655Z",
+  "lastUpdated": "2026-12-01T07:25:53.311Z",
   "stats": {
     "mcpAgents": 6,
     "automationsRunning": 4,
@@ -182,7 +182,7 @@
     },
     {
       "name": "MilestoneBot",
-      "lastRun": "2026-11-29T22:56:40.176Z",
+      "lastRun": "2026-12-01T07:25:53.311Z",
       "status": "ok",
       "schedule": "9AM daily",
       "target": "Notion → data.json"
