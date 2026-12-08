@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T07:37:49.591Z",
+  "lastUpdated": "2026-12-08T14:13:01.774Z",
   "stats": {
     "mcpAgents": 6,
     "automationsRunning": 4,
@@ -198,6 +198,6 @@
   "agendaSummary": "",
   "gantt": {
     "tasks": [],
-    "updatedAt": "2026-12-08T02:55:20.814Z"
+    "updatedAt": "2026-12-08T14:13:01.774Z"
   }
 }
